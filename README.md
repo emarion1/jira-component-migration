@@ -52,7 +52,9 @@ jq --version
 
 You'll need a JIRA bot account with:
 - **Read access** to the source project
-- **Admin access** to the destination project (to create components)
+- **Administrator access** to the destination project (to create components)
+
+⚠️ **IMPORTANT**: The bot account must be added as an **Administrator** to both JIRA projects. Component creation requires Administrator permissions - regular project access is insufficient.
 
 **To create a JIRA Personal Access Token (PAT):**
 1. Log into [JIRA](https://issues.redhat.com) with your bot account
